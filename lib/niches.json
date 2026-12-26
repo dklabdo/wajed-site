@@ -1,0 +1,1109 @@
+[
+ {
+  "n": 1,
+  "cat": "Restauration",
+  "niche": "Pizzerias",
+  "examples": "Pizza, calzone, pizza turque (lahmacun)",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Top commandes du soir"
+ },
+ {
+  "n": 2,
+  "cat": "Restauration",
+  "niche": "Fast-food burgers & tacos",
+  "examples": "Burgers, tacos français, wraps, frites",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Clientèle jeune/étudiants"
+ },
+ {
+  "n": 3,
+  "cat": "Restauration",
+  "niche": "Chawarma & grillades",
+  "examples": "Chawarma, brochettes, merguez, kebab",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 4,
+  "cat": "Restauration",
+  "niche": "Sandwicheries",
+  "examples": "Sandwich thon, kefta, frites-omelette",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Petits budgets"
+ },
+ {
+  "n": 5,
+  "cat": "Restauration",
+  "niche": "Karantika & street food",
+  "examples": "Karantika, mhadjeb, bourek, maakouda",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Très local, fort volume"
+ },
+ {
+  "n": 6,
+  "cat": "Restauration",
+  "niche": "Cuisine traditionnelle",
+  "examples": "Couscous, rechta, chakhchoukha, trida, berkoukes",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Vendredi = pic couscous"
+ },
+ {
+  "n": 7,
+  "cat": "Restauration",
+  "niche": "Cuisine maison (femmes au foyer)",
+  "examples": "Plats du jour, galettes, plats de fêtes",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Différenciation forte vs Yassir/Glovo"
+ },
+ {
+  "n": 8,
+  "cat": "Restauration",
+  "niche": "Chorba & repas de f'tour",
+  "examples": "Chorba frik, harira, bourek, plats complets",
+  "prio": "Haute",
+  "season": "Ramadan",
+  "note": "Menus f'tour à précommander"
+ },
+ {
+  "n": 9,
+  "cat": "Restauration",
+  "niche": "Poissons & fruits de mer",
+  "examples": "Sardines grillées, crevettes, paella",
+  "prio": "Moyenne",
+  "season": "Été / côtes",
+  "note": "Villes côtières"
+ },
+ {
+  "n": 10,
+  "cat": "Restauration",
+  "niche": "Cuisine asiatique",
+  "examples": "Sushi, noodles, cuisine chinoise",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": "Grandes villes (Alger, Oran)"
+ },
+ {
+  "n": 11,
+  "cat": "Restauration",
+  "niche": "Cuisine syrienne & libanaise",
+  "examples": "Mezze, falafel, fatayer, manakish",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 12,
+  "cat": "Restauration",
+  "niche": "Cuisine turque",
+  "examples": "Pide, döner, iskender",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 13,
+  "cat": "Restauration",
+  "niche": "Cuisine italienne",
+  "examples": "Pâtes, risotto, lasagnes",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 14,
+  "cat": "Restauration",
+  "niche": "Healthy & salades",
+  "examples": "Bowls, salades, plats diététiques",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": "Salles de sport, bureaux"
+ },
+ {
+  "n": 15,
+  "cat": "Restauration",
+  "niche": "Petit-déjeuner & brunch",
+  "examples": "Msemen, baghrir, crêpes, omelettes",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": "Créneau matinal"
+ },
+ {
+  "n": 16,
+  "cat": "Restauration",
+  "niche": "Plats pour enfants",
+  "examples": "Menus enfants, nuggets, mini-pizzas",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 17,
+  "cat": "Restauration",
+  "niche": "Repas d'entreprise",
+  "examples": "Plateaux repas, livraison bureaux",
+  "prio": "Moyenne",
+  "season": "Jours ouvrés",
+  "note": "Abonnements B2B"
+ },
+ {
+  "n": 18,
+  "cat": "Restauration",
+  "niche": "Rôtisseries",
+  "examples": "Poulet rôti, poulet braisé",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 19,
+  "cat": "Desserts & boissons",
+  "niche": "Pâtisseries orientales",
+  "examples": "Baklawa, makrout, qalb el louz, griwech, mchekla",
+  "prio": "Haute",
+  "season": "Ramadan / Aïd / fêtes",
+  "note": ""
+ },
+ {
+  "n": 20,
+  "cat": "Desserts & boissons",
+  "niche": "Pâtisseries françaises",
+  "examples": "Tartes, éclairs, mille-feuilles, viennoiseries",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 21,
+  "cat": "Desserts & boissons",
+  "niche": "Gâteaux sur commande",
+  "examples": "Anniversaire, fiançailles, number cake",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Délai de commande 24-72h"
+ },
+ {
+  "n": 22,
+  "cat": "Desserts & boissons",
+  "niche": "Gâteaux traditionnels faits maison",
+  "examples": "Tcharek, dziriette, ghribia, arayech",
+  "prio": "Haute",
+  "season": "Aïd / mariages",
+  "note": "Vendeuses à domicile"
+ },
+ {
+  "n": 23,
+  "cat": "Desserts & boissons",
+  "niche": "Zlabia & douceurs de Ramadan",
+  "examples": "Zlabia, qalb el louz, chamia",
+  "prio": "Haute",
+  "season": "Ramadan",
+  "note": "Pic énorme 1 mois/an"
+ },
+ {
+  "n": 24,
+  "cat": "Desserts & boissons",
+  "niche": "Glaciers",
+  "examples": "Glaces, sorbets, milkshakes",
+  "prio": "Moyenne",
+  "season": "Été",
+  "note": ""
+ },
+ {
+  "n": 25,
+  "cat": "Desserts & boissons",
+  "niche": "Crêperies & gaufres",
+  "examples": "Crêpes, gaufres, pancakes",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 26,
+  "cat": "Desserts & boissons",
+  "niche": "Chocolatiers & dragées",
+  "examples": "Chocolats, dragées, boîtes cadeaux",
+  "prio": "Moyenne",
+  "season": "Mariages / fêtes",
+  "note": ""
+ },
+ {
+  "n": 27,
+  "cat": "Desserts & boissons",
+  "niche": "Cafés & salons de thé",
+  "examples": "Café, cappuccino, thé à la menthe",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 28,
+  "cat": "Desserts & boissons",
+  "niche": "Jus & smoothies",
+  "examples": "Jus frais, cocktails de fruits, smoothies",
+  "prio": "Moyenne",
+  "season": "Été / Ramadan",
+  "note": "Cherbet au Ramadan"
+ },
+ {
+  "n": 29,
+  "cat": "Desserts & boissons",
+  "niche": "Boulangerie viennoiserie",
+  "examples": "Croissants, pains au chocolat, brioches",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 30,
+  "cat": "Courses du quotidien",
+  "niche": "Supérettes & alimentation générale",
+  "examples": "Épicerie, produits laitiers, conserves",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Cœur de la récurrence"
+ },
+ {
+  "n": 31,
+  "cat": "Courses du quotidien",
+  "niche": "Boulangeries",
+  "examples": "Baguette, pain maison, matlou, kesra",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 32,
+  "cat": "Courses du quotidien",
+  "niche": "Fruits & légumes",
+  "examples": "Primeurs, paniers de saison",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 33,
+  "cat": "Courses du quotidien",
+  "niche": "Boucheries",
+  "examples": "Viande ovine, bovine, kefta, merguez",
+  "prio": "Haute",
+  "season": "Ramadan / Aïd",
+  "note": ""
+ },
+ {
+  "n": 34,
+  "cat": "Courses du quotidien",
+  "niche": "Volailles",
+  "examples": "Poulet, dinde, découpes",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 35,
+  "cat": "Courses du quotidien",
+  "niche": "Poissonneries",
+  "examples": "Sardines, merlan, crevettes",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": "Villes côtières"
+ },
+ {
+  "n": 36,
+  "cat": "Courses du quotidien",
+  "niche": "Packs d'eau minérale",
+  "examples": "Packs 1,5L, bonbonnes 19L",
+  "prio": "Haute",
+  "season": "Été",
+  "note": "Produit lourd = forte valeur livraison"
+ },
+ {
+  "n": 37,
+  "cat": "Courses du quotidien",
+  "niche": "Bonbonnes de gaz butane",
+  "examples": "Butane 13kg, propane",
+  "prio": "Haute",
+  "season": "Hiver",
+  "note": "Zones sans gaz de ville"
+ },
+ {
+  "n": 38,
+  "cat": "Courses du quotidien",
+  "niche": "Laiterie & fromagerie",
+  "examples": "Lben, raïb, fromages, beurre",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 39,
+  "cat": "Courses du quotidien",
+  "niche": "Produits d'hygiène & entretien",
+  "examples": "Détergents, papier, couches",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 40,
+  "cat": "Courses du quotidien",
+  "niche": "Produits pour bébés",
+  "examples": "Lait infantile, couches, petits pots",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 41,
+  "cat": "Courses du quotidien",
+  "niche": "Surgelés",
+  "examples": "Frites, légumes, viandes surgelées",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 42,
+  "cat": "Courses du quotidien",
+  "niche": "Grossistes / vente en gros",
+  "examples": "Packs familiaux, cartons",
+  "prio": "Moyenne",
+  "season": "Ramadan",
+  "note": "Familles nombreuses"
+ },
+ {
+  "n": 43,
+  "cat": "Courses du quotidien",
+  "niche": "Produits importés",
+  "examples": "Snacks, sauces et produits étrangers",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 44,
+  "cat": "Terroir & produits locaux",
+  "niche": "Miel",
+  "examples": "Miel de jujubier (sidr), eucalyptus, montagne",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": "Fort panier moyen"
+ },
+ {
+  "n": 45,
+  "cat": "Terroir & produits locaux",
+  "niche": "Huile d'olive",
+  "examples": "Huile de Kabylie, olives",
+  "prio": "Moyenne",
+  "season": "Hiver (récolte)",
+  "note": ""
+ },
+ {
+  "n": 46,
+  "cat": "Terroir & produits locaux",
+  "niche": "Dattes",
+  "examples": "Deglet Nour, ghars, mech degla",
+  "prio": "Moyenne",
+  "season": "Ramadan",
+  "note": ""
+ },
+ {
+  "n": 47,
+  "cat": "Terroir & produits locaux",
+  "niche": "Épices & herbes",
+  "examples": "Ras el hanout, cumin, herbes séchées",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 48,
+  "cat": "Terroir & produits locaux",
+  "niche": "Café torréfié",
+  "examples": "Café moulu, torréfaction artisanale",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 49,
+  "cat": "Terroir & produits locaux",
+  "niche": "Semoule & produits céréaliers",
+  "examples": "Couscous roulé main, frik, berkoukes",
+  "prio": "Moyenne",
+  "season": "Ramadan / Aïd",
+  "note": ""
+ },
+ {
+  "n": 50,
+  "cat": "Terroir & produits locaux",
+  "niche": "Conserves & confitures maison",
+  "examples": "Confitures, harissa, piments, citrons confits",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 51,
+  "cat": "Terroir & produits locaux",
+  "niche": "Fruits secs",
+  "examples": "Amandes, noix, cacahuètes, pistaches",
+  "prio": "Moyenne",
+  "season": "Ramadan / Aïd",
+  "note": "Ingrédients pâtisserie"
+ },
+ {
+  "n": 52,
+  "cat": "Terroir & produits locaux",
+  "niche": "Produits bio & fermiers",
+  "examples": "Œufs fermiers, légumes bio, poulet fermier",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 53,
+  "cat": "Terroir & produits locaux",
+  "niche": "Produits sahariens",
+  "examples": "Tisanes, khôl, plantes du Sud",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 54,
+  "cat": "Beauté & bien-être",
+  "niche": "Parapharmacie",
+  "examples": "Soins visage, crèmes, compléments",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Médicaments = réglementé"
+ },
+ {
+  "n": 55,
+  "cat": "Beauté & bien-être",
+  "niche": "Cosmétiques & maquillage",
+  "examples": "Maquillage, skincare",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 56,
+  "cat": "Beauté & bien-être",
+  "niche": "Parfums",
+  "examples": "Parfums originaux, oud, musc, encens",
+  "prio": "Haute",
+  "season": "Aïd / fêtes",
+  "note": ""
+ },
+ {
+  "n": 57,
+  "cat": "Beauté & bien-être",
+  "niche": "Produits naturels",
+  "examples": "Henné, savon beldi, ghassoul, huiles",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 58,
+  "cat": "Beauté & bien-être",
+  "niche": "Soins capillaires",
+  "examples": "Shampoings, huiles, extensions",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 59,
+  "cat": "Beauté & bien-être",
+  "niche": "Produits pour hommes",
+  "examples": "Barbe, rasage, parfums homme",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 60,
+  "cat": "Beauté & bien-être",
+  "niche": "Optique",
+  "examples": "Lentilles, lunettes de soleil",
+  "prio": "Basse",
+  "season": "Été",
+  "note": ""
+ },
+ {
+  "n": 61,
+  "cat": "Beauté & bien-être",
+  "niche": "Matériel médical",
+  "examples": "Tensiomètres, glucomètres, orthopédie",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 62,
+  "cat": "Beauté & bien-être",
+  "niche": "Compléments sportifs",
+  "examples": "Protéines, vitamines, shakers",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 63,
+  "cat": "Mode & accessoires",
+  "niche": "Prêt-à-porter femme",
+  "examples": "Robes, hijabs, abayas, ensembles",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 64,
+  "cat": "Mode & accessoires",
+  "niche": "Prêt-à-porter homme",
+  "examples": "T-shirts, jeans, survêtements",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 65,
+  "cat": "Mode & accessoires",
+  "niche": "Vêtements enfants",
+  "examples": "Habits de l'Aïd, uniformes",
+  "prio": "Haute",
+  "season": "Aïd / rentrée",
+  "note": ""
+ },
+ {
+  "n": 66,
+  "cat": "Mode & accessoires",
+  "niche": "Mode traditionnelle",
+  "examples": "Karakou, kaftan, chedda, robe kabyle, djellaba",
+  "prio": "Moyenne",
+  "season": "Mariages / Aïd",
+  "note": ""
+ },
+ {
+  "n": 67,
+  "cat": "Mode & accessoires",
+  "niche": "Location de tenues",
+  "examples": "Robes de soirée, tenues traditionnelles, costumes",
+  "prio": "Moyenne",
+  "season": "Saison des mariages",
+  "note": "Été = saison des mariages"
+ },
+ {
+  "n": 68,
+  "cat": "Mode & accessoires",
+  "niche": "Chaussures",
+  "examples": "Baskets, chaussures de ville, sandales",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 69,
+  "cat": "Mode & accessoires",
+  "niche": "Sacs & maroquinerie",
+  "examples": "Sacs, portefeuilles, ceintures",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 70,
+  "cat": "Mode & accessoires",
+  "niche": "Bijoux & montres",
+  "examples": "Bijoux fantaisie, argent, montres",
+  "prio": "Moyenne",
+  "season": "Fêtes",
+  "note": ""
+ },
+ {
+  "n": 71,
+  "cat": "Mode & accessoires",
+  "niche": "Lingerie & pyjamas",
+  "examples": "Lingerie, pyjamas, peignoirs",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 72,
+  "cat": "Mode & accessoires",
+  "niche": "Vêtements de sport",
+  "examples": "Tenues de sport, maillots de foot",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 73,
+  "cat": "Mode & accessoires",
+  "niche": "Couture & retouches",
+  "examples": "Retouches, couturières à domicile",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Service"
+ },
+ {
+  "n": 74,
+  "cat": "Tech & électronique",
+  "niche": "Téléphones",
+  "examples": "Smartphones neufs et reconditionnés",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 75,
+  "cat": "Tech & électronique",
+  "niche": "Accessoires téléphone",
+  "examples": "Coques, chargeurs, écouteurs, protections",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Petit prix, fort volume"
+ },
+ {
+  "n": 76,
+  "cat": "Tech & électronique",
+  "niche": "Informatique",
+  "examples": "PC, laptops, périphériques",
+  "prio": "Moyenne",
+  "season": "Rentrée",
+  "note": ""
+ },
+ {
+  "n": 77,
+  "cat": "Tech & électronique",
+  "niche": "Gaming",
+  "examples": "Consoles, manettes, jeux, cartes",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 78,
+  "cat": "Tech & électronique",
+  "niche": "Recharges & flexy",
+  "examples": "Recharges Mobilis, Djezzy, Ooredoo, cartes",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": "Possible en numérique"
+ },
+ {
+  "n": 79,
+  "cat": "Tech & électronique",
+  "niche": "Réparation téléphones",
+  "examples": "Écrans, batteries (collecte/retour)",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Service"
+ },
+ {
+  "n": 80,
+  "cat": "Maison & bricolage",
+  "niche": "Petit électroménager",
+  "examples": "Mixeurs, cafetières, fers à repasser",
+  "prio": "Moyenne",
+  "season": "Ramadan",
+  "note": ""
+ },
+ {
+  "n": 81,
+  "cat": "Maison & bricolage",
+  "niche": "Gros électroménager",
+  "examples": "Frigo, climatiseur, machine à laver",
+  "prio": "Basse",
+  "season": "Été (clim)",
+  "note": "Livraison spéciale"
+ },
+ {
+  "n": 82,
+  "cat": "Maison & bricolage",
+  "niche": "Ustensiles de cuisine",
+  "examples": "Couscoussiers, tajines, casseroles",
+  "prio": "Moyenne",
+  "season": "Ramadan",
+  "note": ""
+ },
+ {
+  "n": 83,
+  "cat": "Maison & bricolage",
+  "niche": "Décoration intérieure",
+  "examples": "Rideaux, tapis, cadres, luminaires",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 84,
+  "cat": "Maison & bricolage",
+  "niche": "Linge de maison",
+  "examples": "Draps, couvertures, serviettes",
+  "prio": "Moyenne",
+  "season": "Hiver / mariages",
+  "note": "Trousseau de mariée"
+ },
+ {
+  "n": 85,
+  "cat": "Maison & bricolage",
+  "niche": "Quincaillerie",
+  "examples": "Outils, visserie, serrures",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 86,
+  "cat": "Maison & bricolage",
+  "niche": "Matériel électrique & plomberie",
+  "examples": "Ampoules, câbles, robinets",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 87,
+  "cat": "Maison & bricolage",
+  "niche": "Peinture & droguerie",
+  "examples": "Peinture, pinceaux, produits",
+  "prio": "Basse",
+  "season": "Été",
+  "note": ""
+ },
+ {
+  "n": 88,
+  "cat": "Maison & bricolage",
+  "niche": "Plantes & jardinage",
+  "examples": "Plantes, pots, terreau, graines",
+  "prio": "Basse",
+  "season": "Printemps",
+  "note": ""
+ },
+ {
+  "n": 89,
+  "cat": "Maison & bricolage",
+  "niche": "Meubles",
+  "examples": "Meubles, matelas",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Livraison spéciale"
+ },
+ {
+  "n": 90,
+  "cat": "Auto & moto",
+  "niche": "Pièces détachées auto",
+  "examples": "Filtres, plaquettes, batteries",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 91,
+  "cat": "Auto & moto",
+  "niche": "Huiles & lubrifiants",
+  "examples": "Huile moteur, liquide de refroidissement",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 92,
+  "cat": "Auto & moto",
+  "niche": "Accessoires auto",
+  "examples": "Housses, tapis, chargeurs, désodorisants",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 93,
+  "cat": "Auto & moto",
+  "niche": "Pneus",
+  "examples": "Pneus voiture et moto",
+  "prio": "Basse",
+  "season": "Hiver",
+  "note": ""
+ },
+ {
+  "n": 94,
+  "cat": "Auto & moto",
+  "niche": "Lavage auto à domicile",
+  "examples": "Lavage, nettoyage intérieur",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Service"
+ },
+ {
+  "n": 95,
+  "cat": "Auto & moto",
+  "niche": "Pièces moto & scooter",
+  "examples": "Pièces, casques, accessoires",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 96,
+  "cat": "Fêtes & occasions",
+  "niche": "Fleuristes",
+  "examples": "Bouquets, compositions",
+  "prio": "Moyenne",
+  "season": "Fêtes / 8 mars",
+  "note": "8 mars = gros pic"
+ },
+ {
+  "n": 97,
+  "cat": "Fêtes & occasions",
+  "niche": "Coffrets cadeaux",
+  "examples": "Box cadeaux, paniers garnis",
+  "prio": "Moyenne",
+  "season": "Fêtes",
+  "note": ""
+ },
+ {
+  "n": 98,
+  "cat": "Fêtes & occasions",
+  "niche": "Traiteurs",
+  "examples": "Mariages, fiançailles, circoncisions",
+  "prio": "Moyenne",
+  "season": "Saison des mariages",
+  "note": ""
+ },
+ {
+  "n": 99,
+  "cat": "Fêtes & occasions",
+  "niche": "Articles de fête",
+  "examples": "Ballons, décoration, bougies",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 100,
+  "cat": "Fêtes & occasions",
+  "niche": "Articles de henna & mariage",
+  "examples": "Hennaya, plateaux, accessoires de mariée",
+  "prio": "Basse",
+  "season": "Saison des mariages",
+  "note": ""
+ },
+ {
+  "n": 101,
+  "cat": "Fêtes & occasions",
+  "niche": "Location de matériel de fête",
+  "examples": "Tables, chaises, vaisselle, sono",
+  "prio": "Basse",
+  "season": "Été",
+  "note": "Service"
+ },
+ {
+  "n": 102,
+  "cat": "Fêtes & occasions",
+  "niche": "Articles religieux",
+  "examples": "Tapis de prière, chapelets, Corans, encens",
+  "prio": "Moyenne",
+  "season": "Ramadan",
+  "note": ""
+ },
+ {
+  "n": 103,
+  "cat": "Fêtes & occasions",
+  "niche": "Aïd el Adha",
+  "examples": "Accessoires de sacrifice, découpe, charbon",
+  "prio": "Moyenne",
+  "season": "Aïd el Adha",
+  "note": "Saisonnier très fort"
+ },
+ {
+  "n": 104,
+  "cat": "Éducation & loisirs",
+  "niche": "Librairie & papeterie",
+  "examples": "Livres, fournitures, cartables",
+  "prio": "Moyenne",
+  "season": "Rentrée",
+  "note": ""
+ },
+ {
+  "n": 105,
+  "cat": "Éducation & loisirs",
+  "niche": "Livres parascolaires",
+  "examples": "Annales BAC/BEM, cahiers d'exercices",
+  "prio": "Moyenne",
+  "season": "Avant examens",
+  "note": ""
+ },
+ {
+  "n": 106,
+  "cat": "Éducation & loisirs",
+  "niche": "Impression & photocopies",
+  "examples": "Impression de documents, reliure",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Étudiants"
+ },
+ {
+  "n": 107,
+  "cat": "Éducation & loisirs",
+  "niche": "Jouets",
+  "examples": "Jouets, jeux de société",
+  "prio": "Moyenne",
+  "season": "Aïd / fin d'année",
+  "note": ""
+ },
+ {
+  "n": 108,
+  "cat": "Éducation & loisirs",
+  "niche": "Articles de sport",
+  "examples": "Ballons, haltères, vélos",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 109,
+  "cat": "Éducation & loisirs",
+  "niche": "Matériel de camping & plage",
+  "examples": "Parasols, glacières, tentes",
+  "prio": "Basse",
+  "season": "Été",
+  "note": ""
+ },
+ {
+  "n": 110,
+  "cat": "Éducation & loisirs",
+  "niche": "Instruments de musique",
+  "examples": "Guitares, derbouka, accessoires",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 111,
+  "cat": "Animaux",
+  "niche": "Animalerie",
+  "examples": "Croquettes, litière, accessoires",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 112,
+  "cat": "Animaux",
+  "niche": "Oiseaux & aquariophilie",
+  "examples": "Graines, cages, aquariums",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Chardonneret très populaire"
+ },
+ {
+  "n": 113,
+  "cat": "Animaux",
+  "niche": "Toilettage à domicile",
+  "examples": "Toilettage chiens et chats",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Service"
+ },
+ {
+  "n": 114,
+  "cat": "Animaux",
+  "niche": "Vétérinaire & soins",
+  "examples": "Produits vétérinaires, antiparasitaires",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 115,
+  "cat": "Services & logistique",
+  "niche": "Coursier « tout envoyer »",
+  "examples": "Récupérer et livrer un objet ou un colis",
+  "prio": "Haute",
+  "season": "Toute l'année",
+  "note": "Service phare type Glovo"
+ },
+ {
+  "n": 116,
+  "cat": "Services & logistique",
+  "niche": "Pressing & blanchisserie",
+  "examples": "Lavage, repassage, nettoyage tapis",
+  "prio": "Moyenne",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 117,
+  "cat": "Services & logistique",
+  "niche": "Nettoyage à domicile",
+  "examples": "Ménage, grand nettoyage avant Ramadan",
+  "prio": "Moyenne",
+  "season": "Avant Ramadan / Aïd",
+  "note": ""
+ },
+ {
+  "n": 118,
+  "cat": "Services & logistique",
+  "niche": "Plombier / électricien",
+  "examples": "Interventions rapides",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 119,
+  "cat": "Services & logistique",
+  "niche": "Déménagement & transport",
+  "examples": "Petits déménagements, transport de meubles",
+  "prio": "Basse",
+  "season": "Été",
+  "note": ""
+ },
+ {
+  "n": 120,
+  "cat": "Services & logistique",
+  "niche": "Coiffure à domicile",
+  "examples": "Coiffure, maquillage de mariée",
+  "prio": "Basse",
+  "season": "Saison des mariages",
+  "note": ""
+ },
+ {
+  "n": 121,
+  "cat": "Services & logistique",
+  "niche": "Paiement de factures",
+  "examples": "Sonelgaz, eau, internet (collecte)",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ },
+ {
+  "n": 122,
+  "cat": "Services & logistique",
+  "niche": "Achat en pharmacie sur ordonnance",
+  "examples": "Coursier qui achète pour le client",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": "Vérifier le cadre légal"
+ },
+ {
+  "n": 123,
+  "cat": "Services & logistique",
+  "niche": "Tabac & presse",
+  "examples": "Journaux, cartes, petits articles",
+  "prio": "Basse",
+  "season": "Toute l'année",
+  "note": ""
+ }
+]
