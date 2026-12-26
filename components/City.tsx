@@ -3,7 +3,6 @@ import { motion, useScroll, useTransform } from 'motion/react';
 import { useRef, useState } from 'react';
 import { Lines, Reveal } from './ui';
 
-const wilayas = ['Alger', 'Oran', 'Constantine', 'Annaba', 'Blida', 'Sétif', 'Béjaïa', 'Tlemcen'];
 
 export default function City() {
   const ref = useRef<HTMLElement>(null);
@@ -22,9 +21,6 @@ export default function City() {
         <Reveal className="city-search" delay={0.25}>
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Enter your city or wilaya" aria-label="City or wilaya" />
           <a href="#download" className="btn btn-green">Get the app</a>
-        </Reveal>
-        <Reveal className="chips" delay={0.3}>
-          {wilayas.map((w) => <button key={w} onClick={() => setQ(w)}>{w}</button>)}<span>+ more soon</span>
         </Reveal>
       </div>
     </section>

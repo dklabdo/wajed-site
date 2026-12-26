@@ -41,8 +41,7 @@ export default function DeliveryForm() {
 
   if (done) return (
     <div className="pform success" id="formulaire">
-      <div className="ok-mark">✓</div>
-      <h3 className="display">C’est noté, <em className="acc">{s.fullName.split(' ')[0]}</em> !</h3>
+            <h3 className="display">C’est noté, <em className="acc">{s.fullName.split(' ')[0]}</em> !</h3>
       <p>Vous êtes sur la liste des livreurs de lancement à {s.wilaya}. L’équipe Wajed vous écrit sur WhatsApp au <b>{s.phone}</b> avec la suite.</p>
     </div>
   );

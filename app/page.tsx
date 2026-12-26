@@ -21,7 +21,7 @@ export default function Page() {
       <Showcase />
       <Reels />
       <Trust />
-      <Sellers />
+      
       <City />
       <Faq />
       <FinalCta />

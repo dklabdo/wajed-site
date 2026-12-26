@@ -10,7 +10,6 @@ export default function NicheGrid({ niches }: { niches: Niche[] }) {
     <div className="niche-grid">
       {niches.map((n) => (
         <button type="button" key={n.n} className="niche" onClick={() => pick(n.niche)}>
-          {n.prio === 'Haute' && <span className="np">Priorité lancement</span>}
           <b>{n.niche}</b>
           <small>{n.examples}</small>
           <span className="n-go">Je suis dans cette niche →</span>

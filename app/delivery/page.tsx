@@ -5,6 +5,7 @@ import DeliveryForm from '@/components/partner/DeliveryForm';
 import PartnerFaq from '@/components/partner/Faq';
 import MobileCta from '@/components/partner/MobileCta';
 import Phone from '@/components/Phone';
+import CatIcon from '@/components/partner/CatIcon';
 import Footer from '@/components/Footer';
 import { Lines, Reveal } from '@/components/ui';
 
@@ -28,12 +29,12 @@ export default function DeliveryPage() {
         <div className="hero-bg"><i className="shape s1" /><i className="shape s2" /><i className="grid" /></div>
         <div className="wrap p-hero-grid">
           <div>
-            <Reveal className="p-badge"><i />Pré-lancement · Livreurs de lancement</Reveal>
+            <Reveal className="kicker white">Pré-lancement · Livreurs de lancement</Reveal>
             <h1 className="display p-title"><Lines text="Livrez avec|<Wajed.>" /></h1>
             <Reveal as="p" className="lead" delay={0.2}>Rejoignez l’équipe de livreurs qui fera arriver chaque commande, vite et bien. Inscription en 1 minute.</Reveal>
             <Reveal delay={0.3} className="p-cta-row"><a href="#formulaire" className="btn btn-lime">Je veux livrer →</a><span className="p-note">Gratuit, sans engagement</span></Reveal>
           </div>
-          <div className="p-hero-stage"><div className="p-emoji" aria-hidden>🛵</div><Phone screen="s-06-order-details" priority label="Détails d’une commande à livrer" /></div>
+          <div className="p-hero-stage"><CatIcon icon="helmet" size={300} className="p-icon" priority /><Phone screen="s-06-order-details" priority label="Détails d’une commande à livrer" /></div>
         </div>
       </section>
       <section className="section p-benefits">
@@ -42,15 +43,12 @@ export default function DeliveryPage() {
           <div className="ben-grid">{points.map(([t, d], i) => <Reveal key={t} delay={i * 0.08} className="ben"><span className="ben-n">0{i + 1}</span><h3 className="display">{t}</h3><p>{d}</p></Reveal>)}</div>
         </div>
       </section>
-      <section className="section p-form-sec">
-        <div className="wrap p-form-grid">
-          <aside className="p-form-aside">
-            <Reveal className="kicker">Rejoignez le lancement</Reveal>
-            <h2 className="display h2"><Lines text="Réservez|<votre place.>" /></h2>
-            <p className="sec-sub mt">Vous avez un commerce ? <Link href="/store" className="linkish">Devenez partenaire commerçant</Link>.</p>
-          </aside>
-          <DeliveryForm />
+      <section className="p-form-sec">
+        <div className="wrap p-form-head">
+          <div><Reveal className="kicker">Rejoignez le lancement</Reveal><h2 className="display h2"><Lines text="Réservez|<votre place.>" /></h2></div>
+          <p className="sec-sub">Vous avez un commerce ? <Link href="/store" className="linkish">Devenez partenaire commerçant</Link>.</p>
         </div>
+        <DeliveryForm />
       </section>
       <section className="section faq p-faq">
         <div className="wrap faq-grid"><div><Reveal className="kicker">Questions</Reveal><h2 className="display h2"><Lines text="Vous vous|<demandez…>" /></h2></div>

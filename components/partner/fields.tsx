@@ -29,10 +29,10 @@ export function Multi({ options, value = [], onChange, max, extra }: { options: 
 }
 
 /** A questionnaire item: French + Arabic label, "why we ask" line and a "Passer" button for optional ones. */
-export function QBlock({ no, fr, ar, optional, why, error, onSkip, children, id }: { no: string; fr: string; ar: string; optional?: boolean; why?: string; error?: string; onSkip?: () => void; children: React.ReactNode; id?: string }) {
+export function QBlock({ no, fr, ar, optional, why, error, onSkip, children, id, wide }: { wide?: boolean; no: string; fr: string; ar: string; optional?: boolean; why?: string; error?: string; onSkip?: () => void; children: React.ReactNode; id?: string }) {
   const [skipped, setSkipped] = useState(false);
   return (
-    <div className={`q ${error ? 'has-err' : ''} ${skipped ? 'skipped' : ''}`} id={id}>
+    <div className={`q ${wide ? 'wide' : ''} ${error ? 'has-err' : ''} ${skipped ? 'skipped' : ''}`} id={id}>
       <div className="q-head">
         <div>
           <span className="q-no">{no}</span>

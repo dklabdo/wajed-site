@@ -6,9 +6,9 @@ export type ExtraQ = { id: string; fr: string; ar: string; multi?: boolean; opti
 
 export type Category = {
   slug: string;
+  icon?: string; // /public/icons/<icon>.png (branded 3D render); categories without one fall back to the Wajed mark
   name: string; // exactly as in categories.xlsx
   ar: string;
-  emoji: string;
   headline: string; // hero line, "|" splits lines, <x> = accent
   pitch: string;
   benefits: { t: string; d: string }[];
@@ -20,7 +20,7 @@ export type Category = {
 type Meta = Omit<Category, 'niches' | 'slug'> & { slug: string };
 
 const meta: Meta[] = [
-  { slug: 'restauration', name: 'Restauration', ar: 'المطاعم', emoji: '🍕',
+  { slug: 'restauration', icon: 'burger', name: 'Restauration', ar: 'المطاعم',
     headline: 'Vos plats,|<livrés> plus vite.',
     pitch: 'Pizzas, tacos, couscous ou cuisine maison : Wajed met votre carte en vidéo devant des clients qui ont faim, juste à côté de chez vous.',
     benefits: [
@@ -31,7 +31,7 @@ const meta: Meta[] = [
     ],
     stat: '9 niches à priorité haute, de la pizzeria à la cuisine maison',
     extra: { id: 'serviceModes', fr: 'Comment servez-vous vos clients ?', ar: 'كيف تخدم زبائنك؟', multi: true, options: ['Sur place', 'À emporter', 'Livraison', 'Menus f’tour', 'Plateaux entreprises'] } },
-  { slug: 'desserts-boissons', name: 'Desserts & boissons', ar: 'الحلويات والمشروبات', emoji: '🍰',
+  { slug: 'desserts-boissons', icon: 'icecream', name: 'Desserts & boissons', ar: 'الحلويات والمشروبات',
     headline: 'Vos gâteaux,|<commandés> avant même la vitrine.',
     pitch: 'Pâtisserie, gâteaux sur commande, zlabia, jus et cafés : montrez vos créations en vidéo et recevez les commandes (et les précommandes) dans l’app.',
     benefits: [
@@ -42,7 +42,7 @@ const meta: Meta[] = [
     ],
     stat: 'Ramadan, Aïd, mariages : 6 niches à priorité haute et des pics énormes',
     extra: { id: 'madeToOrder', fr: 'Que préparez-vous surtout ?', ar: 'ماذا تحضر أكثر؟', multi: true, options: ['Gâteaux sur commande', 'Pâtisserie du jour', 'Douceurs de Ramadan', 'Boissons & jus', 'Boîtes cadeaux'] } },
-  { slug: 'courses-du-quotidien', name: 'Courses du quotidien', ar: 'المقاضي اليومية', emoji: '🛒',
+  { slug: 'courses-du-quotidien', icon: 'basket', name: 'Courses du quotidien', ar: 'المقاضي اليومية',
     headline: 'Les courses du quartier,|<livrées> en un tap.',
     pitch: 'Supérettes, boucheries, primeurs, packs d’eau, butane : devenez le magasin que vos voisins commandent chaque semaine.',
     benefits: [
@@ -53,7 +53,7 @@ const meta: Meta[] = [
     ],
     stat: '9 niches à priorité haute : le socle de l’usage quotidien',
     extra: { id: 'heavyItems', fr: 'Livrez-vous des produits lourds ou volumineux ?', ar: 'هل توصل منتجات ثقيلة؟', multi: true, options: ['Packs d’eau', 'Bonbonnes de gaz', 'Cartons / gros', 'Produits frais', 'Non'] } },
-  { slug: 'terroir-produits-locaux', name: 'Terroir & produits locaux', ar: 'منتجات الأرض والتراث', emoji: '🍯',
+  { slug: 'terroir-produits-locaux', icon: 'honey', name: 'Terroir & produits locaux', ar: 'منتجات الأرض والتراث',
     headline: 'Le goût du terroir,|<partout> en Algérie.',
     pitch: 'Miel, huile d’olive, dattes, épices, café torréfié : racontez votre savoir-faire en vidéo et vendez au-delà de votre marché.',
     benefits: [
@@ -64,7 +64,7 @@ const meta: Meta[] = [
     ],
     stat: '10 niches, dont le miel, l’huile et les dattes à fort panier moyen',
     extra: { id: 'origin', fr: 'D’où viennent vos produits ?', ar: 'من أين منتجاتك؟', multi: true, options: ['Ma ferme / mon atelier', 'Producteurs partenaires', 'Coopérative', 'Produits importés'] } },
-  { slug: 'beaute-bien-etre', name: 'Beauté & bien-être', ar: 'الجمال والعناية', emoji: '💄',
+  { slug: 'beaute-bien-etre', icon: 'cosmetics', name: 'Beauté & bien-être', ar: 'الجمال والعناية',
     headline: 'Votre beauté,|<en vitrine> sur tous les téléphones.',
     pitch: 'Parapharmacie, cosmétiques, parfums, soins naturels : mettez vos produits en scène et recevez des commandes de clientes fidèles.',
     benefits: [
@@ -75,7 +75,7 @@ const meta: Meta[] = [
     ],
     stat: '3 niches à priorité haute : parapharmacie, cosmétiques et parfums',
     extra: { id: 'regulated', fr: 'Vendez-vous des produits réglementés ?', ar: 'هل تبيع منتجات مرخصة؟', options: ['Parapharmacie agréée', 'Cosmétiques / parfums', 'Produits naturels', 'Matériel médical'] } },
-  { slug: 'mode-accessoires', name: 'Mode & accessoires', ar: 'الموضة والإكسسوارات', emoji: '👗',
+  { slug: 'mode-accessoires', icon: 'hoodie', name: 'Mode & accessoires', ar: 'الموضة والإكسسوارات',
     headline: 'Votre collection,|<portée> avant même l’essayage.',
     pitch: 'Prêt-à-porter, chaussures, mode traditionnelle, bijoux : un reel par modèle, une commande en trois taps.',
     benefits: [
@@ -86,7 +86,7 @@ const meta: Meta[] = [
     ],
     stat: '4 niches à priorité haute : femme, homme, enfants et chaussures',
     extra: { id: 'returns', fr: 'Acceptez-vous échanges ou retours ?', ar: 'هل تقبل التبديل أو الإرجاع؟', options: ['Échange uniquement', 'Retour possible', 'Pas de retour'] } },
-  { slug: 'tech-electronique', name: 'Tech & électronique', ar: 'التكنولوجيا والإلكترونيات', emoji: '📱',
+  { slug: 'tech-electronique', icon: 'watch', name: 'Tech & électronique', ar: 'التكنولوجيا والإلكترونيات',
     headline: 'Votre stock tech,|<livré> avant la fermeture.',
     pitch: 'Accessoires, smartphones, informatique, gaming : petits prix à fort volume ou paniers élevés, Wajed vous amène des acheteurs prêts à commander.',
     benefits: [
@@ -97,7 +97,7 @@ const meta: Meta[] = [
     ],
     stat: 'Accessoires téléphone : petit prix, fort volume, priorité haute',
     extra: { id: 'warranty', fr: 'Quelle garantie proposez-vous ?', ar: 'ما هو الضمان؟', multi: true, options: ['Garantie constructeur', 'Garantie boutique', 'Produits reconditionnés', 'Aucune'] } },
-  { slug: 'maison-bricolage', name: 'Maison & bricolage', ar: 'المنزل والبريكولاج', emoji: '🏠',
+  { slug: 'maison-bricolage', icon: 'drill', name: 'Maison & bricolage', ar: 'المنزل والبريكولاج',
     headline: 'Tout pour la maison,|<à la porte> du client.',
     pitch: 'Électroménager, ustensiles, déco, linge, quincaillerie : touchez les foyers qui équipent, rénovent ou préparent un mariage.',
     benefits: [
@@ -108,7 +108,7 @@ const meta: Meta[] = [
     ],
     stat: '10 niches de l’électroménager à la quincaillerie',
     extra: { id: 'bulky', fr: 'Vos articles sont-ils encombrants ?', ar: 'هل منتجاتك كبيرة الحجم؟', options: ['Non, tout tient sur une moto', 'Oui, il faut un véhicule', 'Les deux'] } },
-  { slug: 'auto-moto', name: 'Auto & moto', ar: 'السيارات والدراجات', emoji: '🚗',
+  { slug: 'auto-moto', icon: 'helmet', name: 'Auto & moto', ar: 'السيارات والدراجات',
     headline: 'Vos pièces auto,|<chez le client> en un tap.',
     pitch: 'Pièces détachées, huiles, accessoires, pneus : le client commande pendant qu’il est en panne, vous livrez sans qu’il perde sa journée.',
     benefits: [
@@ -119,7 +119,7 @@ const meta: Meta[] = [
     ],
     stat: '6 niches : pièces, huiles, pneus, accessoires, moto',
     extra: { id: 'condition', fr: 'Vous vendez du…', ar: 'تبيع…', options: ['Neuf', 'Occasion', 'Neuf et occasion'] } },
-  { slug: 'fetes-occasions', name: 'Fêtes & occasions', ar: 'الأفراح والمناسبات', emoji: '🎉',
+  { slug: 'fetes-occasions', icon: 'flowers', name: 'Fêtes & occasions', ar: 'الأفراح والمناسبات',
     headline: 'Chaque occasion,|<bien préparée.>',
     pitch: 'Fleuristes, coffrets cadeaux, traiteurs, articles de fête : soyez la première adresse quand un client célèbre.',
     benefits: [
@@ -130,7 +130,7 @@ const meta: Meta[] = [
     ],
     stat: '8 niches, du 8 mars à l’Aïd el Adha',
     extra: { id: 'leadTime', fr: 'Quand vos clients commandent-ils ?', ar: 'متى يطلب زبائنك؟', options: ['Dernière minute', 'Une semaine à l’avance', 'Plusieurs semaines', 'Les deux'] } },
-  { slug: 'education-loisirs', name: 'Éducation & loisirs', ar: 'التعليم والترفيه', emoji: '📚',
+  { slug: 'education-loisirs', icon: 'backpack', name: 'Éducation & loisirs', ar: 'التعليم والترفيه',
     headline: 'De la rentrée au week-end,|<livrez le savoir.>',
     pitch: 'Librairies, papeteries, jouets, sport, impression : soyez celui que les étudiants et les parents appellent en premier.',
     benefits: [
@@ -141,7 +141,7 @@ const meta: Meta[] = [
     ],
     stat: '7 niches pour étudiants, parents et sportifs',
     extra: { id: 'target', fr: 'Qui sont vos clients principaux ?', ar: 'من هم زبائنك؟', multi: true, options: ['Étudiants', 'Parents', 'Enfants', 'Sportifs', 'Entreprises'] } },
-  { slug: 'animaux', name: 'Animaux', ar: 'الحيوانات', emoji: '🐾',
+  { slug: 'animaux', icon: 'petbowl', name: 'Animaux', ar: 'الحيوانات',
     headline: 'Pour leurs compagnons,|<on livre tout.>',
     pitch: 'Croquettes, accessoires, aquariophilie, toilettage : les propriétaires d’animaux commandent régulièrement. Soyez leur adresse de confiance.',
     benefits: [
@@ -152,7 +152,7 @@ const meta: Meta[] = [
     ],
     stat: '4 niches, très peu d’offres en ligne aujourd’hui',
     extra: { id: 'sells', fr: 'Que proposez-vous ?', ar: 'ماذا تقدم؟', multi: true, options: ['Alimentation', 'Accessoires', 'Animaux vivants', 'Soins & produits vétérinaires', 'Toilettage'] } },
-  { slug: 'services-logistique', name: 'Services & logistique', ar: 'الخدمات واللوجستيك', emoji: '🛵',
+  { slug: 'services-logistique', icon: 'deliverybag', name: 'Services & logistique', ar: 'الخدمات واللوجستيك',
     headline: 'Votre service,|<sur demande>.',
     pitch: 'Coursier, pressing, nettoyage, dépannage : recevez des demandes de clients qui veulent que ce soit fait, vite et bien.',
     benefits: [

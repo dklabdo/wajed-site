@@ -7,6 +7,7 @@ import NicheGrid from '@/components/partner/NicheGrid';
 import MobileCta from '@/components/partner/MobileCta';
 import PartnerFaq from '@/components/partner/Faq';
 import Phone from '@/components/Phone';
+import CatIcon from '@/components/partner/CatIcon';
 import Footer from '@/components/Footer';
 import { Lines, Reveal } from '@/components/ui';
 import { categories, getCategory, seasonPeaks } from '@/lib/categories';
@@ -49,7 +50,7 @@ export default async function StoreCategoryPage({ params }: Props) {
         <div className="hero-bg"><i className="shape s1" /><i className="shape s2" /><i className="grid" /></div>
         <div className="wrap p-hero-grid">
           <div>
-            <Reveal className="p-badge"><i />Pré-lancement · Partenaires fondateurs</Reveal>
+            <Reveal className="kicker white">Pré-lancement · Partenaires fondateurs</Reveal>
             <h1 className="display p-title"><Lines text={c.headline} /></h1>
             <Reveal as="p" className="lead" delay={0.2}>{c.pitch}</Reveal>
             <Reveal delay={0.3} className="p-cta-row">
@@ -64,7 +65,7 @@ export default async function StoreCategoryPage({ params }: Props) {
               </ul>
             </Reveal>
           </div>
-          <div className="p-hero-stage"><div className="p-emoji" aria-hidden>{c.emoji}</div><Phone screen="c-07-store-page" priority label={`Page boutique ${c.name} sur Wajed`} /></div>
+          <div className="p-hero-stage"><CatIcon icon={c.icon} size={300} className="p-icon" priority /><Phone screen="c-07-store-page" priority label={`Page boutique ${c.name} sur Wajed`} /></div>
         </div>
       </section>
 
@@ -80,6 +81,20 @@ export default async function StoreCategoryPage({ params }: Props) {
             ))}
           </div>
         </div>
+      </section>
+
+            <section className="p-form-sec">
+        <div className="wrap p-form-head">
+          <div><Reveal className="kicker">Rejoignez le lancement</Reveal><h2 className="display h2"><Lines text="Réservez|<votre place.>" /></h2></div>
+          <div className="p-perks"><ul className="ticks">
+            <li>Badge « partenaire fondateur »</li>
+            <li>Boutique mise en ligne avec l’équipe</li>
+            <li>Première vidéo réalisée par Wajed</li>
+            <li>Priorité dans les premiers quartiers ouverts</li>
+          </ul>
+          <p className="p-aside-note">Avantages de lancement indicatifs, confirmés par l’équipe pendant l’onboarding.</p></div>
+        </div>
+        <StoreForm category={c} />
       </section>
 
       <section className="section dark p-how">
@@ -125,22 +140,6 @@ export default async function StoreCategoryPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="section p-form-sec">
-        <div className="wrap p-form-grid">
-          <aside className="p-form-aside">
-            <Reveal className="kicker">Rejoignez le lancement</Reveal>
-            <h2 className="display h2"><Lines text="Réservez|<votre place.>" /></h2>
-            <ul className="ticks mt">
-              <li>Badge « partenaire fondateur »</li>
-              <li>Boutique mise en ligne avec l’équipe</li>
-              <li>Première vidéo réalisée par Wajed</li>
-              <li>Priorité dans les premiers quartiers ouverts</li>
-            </ul>
-            <p className="p-aside-note">Avantages de lancement indicatifs, confirmés par l’équipe pendant l’onboarding.</p>
-          </aside>
-          <StoreForm category={c} />
-        </div>
-      </section>
 
       <section className="section faq p-faq">
         <div className="wrap faq-grid"><div><Reveal className="kicker">Questions</Reveal><h2 className="display h2"><Lines text="Vous vous|<demandez…>" /></h2></div><PartnerFaq items={faq} /></div>
@@ -149,7 +148,7 @@ export default async function StoreCategoryPage({ params }: Props) {
       <section className="p-other">
         <div className="wrap">
           <p className="kicker">Autres catégories</p>
-          <div className="other-row">{others.map((o) => <Link key={o.slug} href={`/store/${o.slug}`}>{o.emoji} {o.name}</Link>)}</div>
+          <div className="other-row">{others.map((o) => <Link key={o.slug} href={`/store/${o.slug}`}><CatIcon icon={o.icon} size={44} className="oi" />{o.name}</Link>)}</div>
         </div>
       </section>
       <Footer />

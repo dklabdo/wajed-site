@@ -5,6 +5,7 @@ import { peaksFromSeason, type Category } from '@/lib/categories';
 import { MAX_CUSTOMERS, MAX_NICHES, Q, WILAYAS, defaultHours, normalizePhone, type Hours, type StorePayload } from '@/lib/partners';
 import { Field, HoursEditor, Multi, QBlock, Single } from './fields';
 import { Arrow, ease } from '../ui';
+import CatIcon from './CatIcon';
 
 type State = {
   businessName: string; ownerName: string; phone: string; wilaya: string; commune: string;
@@ -173,7 +174,7 @@ export default function StoreForm({ category }: { category: Category }) {
     <div className="pform" ref={root} id="formulaire">
       <div className="pf-top">
         <div className="pf-steps" aria-label="Progression">
-          {STEPS.map((t, i) => <span key={t} className={i === step ? 'on' : i < step ? 'done' : ''}><i>{i < step ? '✓' : i + 1}</i><em>{t}</em></span>)}
+          {STEPS.map((t, i) => <span key={t} className={i === step ? 'on' : i < step ? 'done' : ''}><i>{i + 1}</i><em>{t}</em></span>)}
         </div>
         <div className="pf-bar"><motion.i animate={{ width: `${pct}%` }} transition={{ duration: 0.6, ease }} /></div>
         <p className="pf-time">{left ? `Plus que ~${left} min` : 'Dernière étape'} · <span lang="ar" dir="rtl">نشاطك</span>{restored && <> · <button type="button" className="linkish" onClick={reset}>Recommencer</button></>}</p>
@@ -185,7 +186,8 @@ export default function StoreForm({ category }: { category: Category }) {
         <motion.div key={step} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} transition={{ duration: 0.35, ease }}>
           {step === 0 && (
             <div className="pf-grid">
-              <h3 className="pf-h">Parlons de <em>{category.emoji} votre commerce</em></h3>
+              <div className="pf-cat"><CatIcon icon={category.icon} size={64} className="pf-ic" /><span>{category.name}</span></div>
+              <h3 className="pf-h">Parlons de <em>votre commerce</em></h3>
               <p className="pf-sub">4 informations suffisent pour réserver votre place. Le reste se fait en un clic.</p>
               <Field label="Nom du commerce" error={errors.businessName}><input autoComplete="organization" value={s.businessName} onChange={(e) => set('businessName', e.target.value)} placeholder="Ex. Pâtisserie El Wafa" /></Field>
               <Field label="Votre nom" error={errors.ownerName}><input autoComplete="name" value={s.ownerName} onChange={(e) => set('ownerName', e.target.value)} placeholder="Prénom et nom" /></Field>
@@ -203,9 +205,9 @@ export default function StoreForm({ category }: { category: Category }) {
           {step === 1 && (
             <div className="pf-grid">
               <h3 className="pf-h">Votre <em>activité</em> · <span lang="ar" dir="rtl">نشاطك</span></h3>
-              <p className="pf-sub">Catégorie : <b>{category.emoji} {category.name}</b> — déjà choisie pour vous.</p>
+              <p className="pf-sub">Catégorie : <b>{category.name}</b> — déjà choisie pour vous.</p>
 
-              <QBlock id="q-niche" no="2.2" fr="Votre spécialité" ar="التخصص" error={errors.niches} why="Pour choisir les contenus et les audiences qui vous correspondent. 1 à 3 choix.">
+              <QBlock wide id="q-niche" no="2.2" fr="Votre spécialité" ar="التخصص" error={errors.niches} why="Pour choisir les contenus et les audiences qui vous correspondent. 1 à 3 choix.">
                 <Multi options={category.niches.map((n) => n.niche)} value={s.niches} max={MAX_NICHES} onChange={(v) => set('niches', v)}
                   extra={<input className="chip-input" value={s.otherNiche} onChange={(e) => set('otherNiche', e.target.value)} placeholder="Autre : précisez…" maxLength={60} />} />
               </QBlock>
@@ -252,11 +254,11 @@ export default function StoreForm({ category }: { category: Category }) {
               <h3 className="pf-h">Croissance et <em>marketing</em> · <span lang="ar" dir="rtl">التسويق والنمو</span></h3>
               <p className="pf-sub">Tout est facultatif : chaque réponse nous aide à mieux cibler vos vidéos et vos publicités.</p>
 
-              <QBlock no="3.1" fr="Comment vos clients vous trouvent aujourd’hui ?" ar="كيف يعرفك الزبائن؟" optional why="Pour renforcer les canaux qui marchent déjà." onSkip={() => set('found', [])}>
+              <QBlock wide no="3.1" fr="Comment vos clients vous trouvent aujourd’hui ?" ar="كيف يعرفك الزبائن؟" optional why="Pour renforcer les canaux qui marchent déjà." onSkip={() => set('found', [])}>
                 <Multi options={Q.found} value={s.found} onChange={(v) => set('found', v)} />
               </QBlock>
 
-              <QBlock no="3.2" fr="Vos pages sur les réseaux" ar="صفحاتكم" optional why="Pour vous taguer dans les vidéos et réutiliser votre contenu." onSkip={() => { set('facebook', ''); set('instagram', ''); set('tiktok', ''); }}>
+              <QBlock wide no="3.2" fr="Vos pages sur les réseaux" ar="صفحاتكم" optional why="Pour vous taguer dans les vidéos et réutiliser votre contenu." onSkip={() => { set('facebook', ''); set('instagram', ''); set('tiktok', ''); }}>
                 <div className="pf-three">
                   <input aria-label="Facebook" value={s.facebook} onChange={(e) => set('facebook', e.target.value)} placeholder="Facebook (lien ou nom)" />
                   <input aria-label="Instagram" value={s.instagram} onChange={(e) => set('instagram', e.target.value)} placeholder="Instagram (lien ou nom)" />
@@ -278,7 +280,7 @@ export default function StoreForm({ category }: { category: Category }) {
                 </QBlock>
               )}
 
-              <QBlock no="3.6" fr="Vos meilleures périodes de vente" ar="أحسن فترات البيع" optional why="Chaque commerce reçoit son contenu avant son pic." onSkip={() => set('peaks', [])}>
+              <QBlock wide no="3.6" fr="Vos meilleures périodes de vente" ar="أحسن فترات البيع" optional why="Chaque commerce reçoit son contenu avant son pic." onSkip={() => set('peaks', [])}>
                 {!!seasonSuggestion.length && s.peaks && s.peaks.length > 0 && <p className="q-suggest">Pré-rempli d’après vos spécialités : corrigez si besoin.</p>}
                 <Multi options={Q.peaks} value={s.peaks ?? []} onChange={(v) => set('peaks', v)} />
               </QBlock>
@@ -291,11 +293,11 @@ export default function StoreForm({ category }: { category: Category }) {
                 <input value={s.topProduct} maxLength={80} onChange={(e) => set('topProduct', e.target.value)} placeholder={`Ex. ${category.niches[0]?.examples.split(',')[0] ?? 'Votre best-seller'}`} />
               </QBlock>
 
-              <QBlock no="3.9" fr="Votre client type" ar="الزبون المعتاد" optional why={`Pour cibler la bonne audience dans les pubs (${MAX_CUSTOMERS} choix maximum).`} onSkip={() => set('customers', [])}>
+              <QBlock wide no="3.9" fr="Votre client type" ar="الزبون المعتاد" optional why={`Pour cibler la bonne audience dans les pubs (${MAX_CUSTOMERS} choix maximum).`} onSkip={() => set('customers', [])}>
                 <Multi options={Q.customers} value={s.customers} max={MAX_CUSTOMERS} onChange={(v) => set('customers', v)} />
               </QBlock>
 
-              <QBlock no="3.10" fr="Comment avez-vous connu Wajed ?" ar="كيف عرفت واجد؟" optional why="Pour savoir quels canaux font venir les commerçants." onSkip={() => { set('heard', ''); set('referralCode', ''); }}>
+              <QBlock wide no="3.10" fr="Comment avez-vous connu Wajed ?" ar="كيف عرفت واجد؟" optional why="Pour savoir quels canaux font venir les commerçants." onSkip={() => { set('heard', ''); set('referralCode', ''); }}>
                 <Single options={Q.heard} value={s.heard} onChange={(v) => set('heard', v)} />
                 {(s.heard === 'Un autre commerçant' || s.heard === 'Un ami' || s.heard === 'Visite de l’équipe Wajed' || s.referralCode) && (
                   <input className="mt" value={s.referralCode} maxLength={20} onChange={(e) => set('referralCode', e.target.value.toUpperCase())} placeholder="Code de parrainage (si vous en avez un)" />
@@ -346,8 +348,7 @@ function Success({ category, s }: { category: Category; s: State }) {
   const text = `Je rejoins Wajed comme commerce partenaire dès le lancement. Inscris-toi aussi (${category.name}) : ${link}`;
   return (
     <motion.div className="pform success" initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, ease }}>
-      <div className="ok-mark">✓</div>
-      <h3 className="display">Bienvenue, <em className="acc">{s.businessName || 'partenaire'}</em> !</h3>
+            <h3 className="display">Bienvenue, <em className="acc">{s.businessName || 'partenaire'}</em> !</h3>
       <p>Votre place de partenaire fondateur est réservée. L’équipe Wajed vous écrit sur WhatsApp au <b>{s.phone}</b> pour ouvrir votre boutique et préparer votre première vidéo.</p>
       <ol className="ok-next">
         <li><b>1.</b> Vous recevez un message WhatsApp de l’équipe.</li>

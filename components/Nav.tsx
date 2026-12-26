@@ -4,7 +4,7 @@ import { motion } from 'motion/react';
 import { Logo } from './Logo';
 import { Arrow } from './ui';
 
-const links = [['Shop', '#features'], ['How it works', '#how'], ['Reels', '#reels'], ['Sell', '#sell'], ['FAQ', '#faq']];
+const links = [['Shop', '#features'], ['How it works', '#how'], ['Reels', '#reels'],  ['FAQ', '#faq']];
 
 export default function Nav() {
   const [solid, setSolid] = useState(false);
